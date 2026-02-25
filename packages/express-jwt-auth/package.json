@@ -1,6 +1,6 @@
 {
   "name": "@rugved__03/express-jwt-auth",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Reusable Express JWT authentication middleware and token utilities",
   "main": "src/index.js",
   "keywords": [
